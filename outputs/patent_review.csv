@@ -1,0 +1,9 @@
+﻿link_id,patent_id,role,company_name,matched_entity,matched_entity_key,evidence,strength,topic_id,segment_id,note
+L01,DEMOPAT-001,申请人,示例云翼制造有限公司,示例云翼航空科技有限公司,DEMO-CODE-0001,A/B,强关联,KW-DEMO-01,01-10,经历史名称映射定位主体
+L02,DEMOPAT-002,当前权利人,示例云翼航空科技有限公司,示例云翼航空科技有限公司,DEMO-CODE-0001,A/B/E,强关联,KW-DEMO-01,01-10,角色为当前权利人，与申请角色分开记录；历史转出关系仍保留，不代表当前仍持有
+L03,DEMOPAT-003,申请人,示例云翼智能装备有限公司,示例云翼智能装备有限公司,DEMO-CODE-0002,A/B,强关联,KW-DEMO-02,02-01,
+L04,DEMOPAT-003,受让人,示例云翼航空科技有限公司,示例云翼航空科技有限公司,DEMO-CODE-0001,A/B/E,强关联,KW-DEMO-02,02-01,角色为受让人，与申请角色分开记录
+L05,DEMOPAT-004,申请人,示例天行无人机有限公司,示例天行无人机有限公司,DEMO-CODE-0003,A/C,待核,KW-DEMO-01,01-10,同名对应多个信用代码，冲突优先保留待核
+L06,DEMOPAT-005,申请人,星河低空,示例星河低空基建有限公司,DEMO-CODE-0006,C,待核,KW-DEMO-03,03-01,仅注册号等补充身份线索；别名线索待确认
+L07,DEMOPAT-006,申请人,示例云翼控股集团有限公司,,,D,不计有效支持,KW-DEMO-01,01-10,仅集团关系，不计目标企业有效支持
+L08,DEMOPAT-007,申请人,示例无关生物科技有限公司,,,F,不计有效支持,KW-DEMO-01,01-10,

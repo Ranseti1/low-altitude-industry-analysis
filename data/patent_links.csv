@@ -1,0 +1,9 @@
+﻿link_id,patent_id,role,company_name,credit_code,reg_number,alias_name,group_name,topic_id,segment_id,transfer_out
+L01,DEMOPAT-001,申请人,示例云翼制造有限公司,DEMO-CODE-0001,DEMO-REG-0001,,,KW-DEMO-01,01-10,否
+L02,DEMOPAT-002,当前权利人,示例云翼航空科技有限公司,DEMO-CODE-0001,,,,KW-DEMO-01,01-10,是
+L03,DEMOPAT-003,申请人,示例云翼智能装备有限公司,DEMO-CODE-0002,,,,KW-DEMO-02,02-01,否
+L04,DEMOPAT-003,受让人,示例云翼航空科技有限公司,DEMO-CODE-0001,,,,KW-DEMO-02,02-01,否
+L05,DEMOPAT-004,申请人,示例天行无人机有限公司,DEMO-CODE-0003,,,,KW-DEMO-01,01-10,否
+L06,DEMOPAT-005,申请人,星河低空,,DEMO-REG-0006,星河低空,,KW-DEMO-03,03-01,否
+L07,DEMOPAT-006,申请人,示例云翼控股集团有限公司,DEMO-CODE-0099,,,示例云翼制造有限公司,KW-DEMO-01,01-10,否
+L08,DEMOPAT-007,申请人,示例无关生物科技有限公司,DEMO-CODE-0098,,,,KW-DEMO-01,01-10,否
